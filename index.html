@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <title>Book Store</title>
+
+    <link href="style.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<body style="background-color: rgb(200, 245, 245);">
+    <h1>AGGARWAL BOOK STORE</h1>
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <img ondblclick="index.html"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuwY9gazrwHkFuWbefipwLL4uw6LzMBh4pNdxXoYKUJsxkL2fnTWsGXdh2zTbHD-EdP38&usqp=CAU"
+                    onclick="window.location.href='index.html'" />
+                <button style="background-color: white;
+                " class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
+                    aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link home" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link book" href="#">Books</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link Authors" href="#">Authors</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link cart" href="#">Cart🛒</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link profile" href="login.html">Profile</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+    <img id="image1" src="Gemini_Generated_Image_tam9qmtam9qmtam9.png" />
+    <section class="hero">
+        <div class="container1"><br>
+            <h2>Featured Books</h2>
+
+        </div>
+    </section>
+    <div class="books" id="books-section">
+
+
+        <div class="card" style="width: 18rem; ">
+            <img src="https://m.media-amazon.com/images/I/6161h-ZkhuL.jpg" class="card-img-top" alt="python book">
+            <div class="card-body">
+                <h5 class="card-title">PYTHON PROGRAMMING</h5>
+                <p class="card-text">Python Programming: 3 books in 1 - Ultimate Beginner's, Intermediate & Advanced
+                    Guide.</p>
+                <a href="#" class="btn btn-primary">Buy</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="https://m.media-amazon.com/images/I/51qjOVFYXNL._SY445_SX342_.jpg" class="card-img-top"
+                alt="c programming">
+            <div class="card-body">
+                <h5 class="card-title">C PROGRAMMING</h5>
+                <p class="card-text">C Programming For Beginners: The Simple Guide to Learning C Programming Language
+                    Fast!.
+                </p>
+                <a href="#" class="btn btn-primary">Buy</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="https://m.media-amazon.com/images/I/51xiwRkS2oL._SY385_.jpg" class="card-img-top"
+                alt="python book">
+            <div class="card-body">
+                <h5 class="card-title">JAVA PROGRAMMING</h5>
+                <p class="card-text">This new edition of the most trusted book in Java contains new & updated
+                    programming exercises.</p>
+                <a href="#" class="btn btn-primary">Buy</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="https://m.media-amazon.com/images/I/81vQ3RqqEdL._SY385_.jpg" class="card-img-top"
+                alt="python book">
+            <div class="card-body">
+                <h5 class="card-title">The Dhoni Touch</h5>
+                <p class="card-text">Funny, candid, and peppered with delicious anecdotes, The Dhoni Touch reveals an
+                    ordinary man living an extraordinary life</p>
+                <a href="#" class="btn btn-primary">Buy</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="https://m.media-amazon.com/images/I/61Z1Q13ZwDL._SY425_.jpg" class="card-img-top"
+                alt="python book">
+            <div class="card-body">
+                <h5 class="card-title">Ace Against Odds </h5>
+                <p class="card-text">Sania writes with candour of the hardships along the way, of the physical and
+                    emotional trauma caused by injuries and medical procedures.</p>
+                <a href="#" class="btn btn-primary">Buy</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="https://m.media-amazon.com/images/I/81Xt9POiv5L._SY425_.jpg" class="card-img-top"
+                alt="python book">
+            <div class="card-body">
+                <h5 class="card-title">The Race of My Life</h5>
+                <p class="card-text">The Race of My Life documents the journey of an impoverished refugee who rose to
+                    become one of the most towering figures in Indian sports.</p>
+                <a href="#" class="btn btn-primary">Buy</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="https://rekhtabooks.com/cdn/shop/products/neeraj-chopra-cover_dcb696ff-a5fd-4cf4-91b5-adedd6b95f0a.jpg?v=1680038120&width=493"
+                class="card-img-top" alt="python book">
+            <div class="card-body">
+                <h5 class="card-title">NEERAJ CHOPRA</h5>
+                <p class="card-text">It takes readers through his journey to Panchkula andthen to the national camp in
+                    his quest to conquer the world.</p>
+                <a href="#" class="btn btn-primary">Buy</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="https://m.media-amazon.com/images/I/91QZBDGLN8L._SY425_.jpg" class="card-img-top"
+                alt="python book">
+            <div class="card-body">
+                <h5 class="card-title">Tasty Eating for Healthy Living</h5>
+                <p class="card-text">This book involves consuming a nutrient-dense, balanced diet rich in whole
+                    foods—vegetables, fruits, lean proteins, and fiber—while limiting processed items high in sugar,
+                    salt, and unhealthy fats.</p>
+                <a href="#" class="btn btn-primary">Buy</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="authors">
+        <h2>Authors</h2>
+        <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-image">
+                <img
+                    src="https://cipuglobal.org/uploads/board-of-advisors/dr_balagurusamy.webp" />
+            </div>
+            <div class="auht-text">
+                <h1>E. Balagurusamy</h1>
+                <p>He is a renowned Indian educator and author who has pioneered IT education in India. His textbooks on C, C++, and Java are considered "gold standards" for computer science students across Asia.</p>
+            </div>
+        </div>
+    </div>
+        <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-image">
+                <img
+                    src="https://www.cmctalent.com.au/wp-content/uploads/Bharat-Sundaresan-scaled.jpeg" />
+            </div>
+            <div class="auht-text">
+                <h1>Bharat Sundaresan</h1>
+                <p>He is a world-renowned sports journalist and cricket writer known for his deep, unconventional storytelling. Instead of just listing stats, he specializes in "unravelling the enigma" of players by talking to their closest childhood friends and coaches.</p>
+            </div>
+        </div>
+    </div>
+        <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-image">
+                <img
+                    src="DOu1mpcn_400x400.jpg" />
+            </div>
+            <div class="auht-text">
+                <h1>Shivani Gupta</h1>
+                <p>An established sports journalist and anchor, she collaborated with Sania Mirza to structure her life story. She helped balance the technical side of tennis with the personal controversies to create a cohesive autobiography.</p>
+            </div>
+        </div>
+    </div>
+        <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-image">
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgaQSUzsQDk18WK3oYCPZFvUxR84Iwv49ohA&s" />
+            </div>
+            <div class="auht-text">
+                <h1>Sonia Sanwalka</h1>
+                <p>She is the daughter of the late Milkha Singh and worked as his co-author to document his memories. Because she knew him most intimately, she was able to capture the raw emotions of his journey from the Partition to the Olympics.</p>
+            </div>
+        </div>
+    </div>
+        <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-image">
+                <img
+                    src="https://wikimylinks.com/wp-content/uploads/2020/04/Alyona-Kapoor-Sanjeev-Kapoor-wife-Wiki-10.jpg" />
+            </div>
+            <div class="auht-text">
+                <h1>Alyona Kapoor</h1>
+                <p>She is a culinary researcher and the wife of Chef Sanjeev Kapoor, frequently credited as a co-author on his most popular health-focused cookbooks. She plays a key role in testing recipes and managing the editorial side of their vast publishing empire.</p>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <footer>
+        <br>
+        <div class="foot">
+            <p>Made by Vansh Gupta</p>
+        </div>
+    </footer>
+</body>
+<script src="script.js"></script>
+
+</html>

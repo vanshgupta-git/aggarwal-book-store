@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aggarwal Book Store - Login</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-image: url("https://t4.ftcdn.net/jpg/05/88/11/91/360_F_588119127_ai0xZYPNgiPvEebGlR19I0O90qF2SILQ.jpg");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      margin: 0;
+      padding: 0;
+    }
+    .topbar {
+      background-color: black;
+      display: flex;
+      align-items: center;
+      padding: 10px;
+    }
+    .topbar img {
+      max-width: 7%;
+      margin-right: 15px;
+    }
+    .topbar h1 {
+      color: white;
+      margin: 0;
+      flex-grow: 1;
+      text-align: center;
+    }
+    .loginDetails1 {
+      width: 100%;
+      height: calc(100vh - 70px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .loginDetails1 form {
+      background-color: skyblue;
+      padding: 20px;
+      border-radius: 8px;
+      width: 400px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .loginDetails1 h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <img src="https://www.creativefabrica.com/wp-content/uploads/2019/07/Monogram-ABS-Logo-Design-by-Greenlines-Studios.jpg" alt="Logo"/>
+    <h1>AGGARWAL BOOK STORE</h1>
+  </div>
+
+  <div class="loginDetails1">
+    <form onsubmit="return validateLogin()">
+      <h2>Login</h2>
+      <div class="mb-3">
+        <label for="username" class="form-label">Username:</label>
+        <input type="text" id="username" name="username" class="form-control" placeholder="Enter username" required />
+      </div>
+      <div class="mb-3">
+        <label for="password" class="form-label">Password:</label>
+        <input type="password" id="password" name="password" class="form-control" placeholder="Enter password" required />
+      </div>
+      <button type="submit" class="btn btn-primary w-100 mb-2">Submit</button>
+      <a href="login.html" class="btn btn-secondary w-100">Reset</a>
+    </form>
+  </div>
+
+  <script>
+    function validateLogin() {
+      //  Set your valid credentials here
+      const validUsername = "admin";
+      const validPassword = "admin@123";
+
+      //  Get values entered by user
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      if (username === validUsername && password === validPassword) {
+        // redirect if correct
+        window.location.href = "index.html"; 
+        return false; // prevent form default submission
+      } else {
+        alert("Invalid username or password. Try again!");
+        return false; // stay on same page
+      }
+    }
+  </script>
+</body>
+</html>

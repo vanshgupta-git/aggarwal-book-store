@@ -1,0 +1,168 @@
+h1,
+h2,
+h3,
+p,
+h4 {
+    text-align: center;
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+
+}
+
+#image1 {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin-top: 2%;
+}
+
+.books {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    max-width: 250px;
+    flex: 1 1 calc(33.333% - 20px);
+    box-sizing: border-box;
+}
+
+@media (max-width: 992px) {
+    .card {
+        flex: 1 1 calc(50% - 40px);
+    }
+}
+
+@media (max-width: 576px) {
+    .card {
+        flex: 1 1 100%;
+    }
+}
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+.card-body .btn {
+    margin-top: auto;
+}
+.card img {
+    height: 300px;
+}
+.card-title {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.card-text {
+    font-size: 14px;
+}
+
+
+.container-fluid {
+    background-color: black;
+
+}
+.navbar a {
+    color: white;
+}
+.navbar a:hover {
+    color: white;
+}
+
+.nav-item:hover {
+    border-bottom: 2px solid white
+    
+}
+
+.navbar img {
+    height: 40px;
+    cursor: pointer;
+}
+header {
+    position: sticky;
+    top: 0%;
+    z-index: 9999;
+}
+.navbar.scrolled {
+    transition: 0.1s ;
+}
+.navbar .home{
+border-bottom: 2px solid white;
+}
+
+.navbar.scrolled .home{
+    content: "";
+border-bottom: 2px solid black;
+}
+.navbar.scrolled .book {
+    border-bottom: 2px solid white;
+}
+
+.authors{
+    display:grid;
+    justify-content: center;
+    align-items: center;
+}
+.auth-container {
+    background-color: rgb(30, 29, 29);
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.auth-card {
+    display: flex;
+    align-items: flex-start;   
+    gap: 12px;
+    margin: 8px 0;
+    padding: 6px;
+    width: 100%;
+    max-width: 900px;
+    color: white;
+}
+
+.auth-image {
+    position: relative;
+    flex-shrink: 0;       
+}
+
+.auth-image img {
+    width: 200px;
+    border-radius: 10px;
+    display: block;
+}
+
+.auth-text {
+    flex: 1;           
+}
+
+.auth-text h1 {
+    font-size: 18px;
+    margin: 0 0 6px 0;
+    line-height: 1.3;
+    word-break: break-word;  
+}
+
+.auth-text p {
+    margin: 0;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.foot{
+    background-color: rgb(67, 67, 67);
+    color: white;
+    height:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
