@@ -100,14 +100,18 @@ header {
 border-bottom: 2px solid white;
 }
 
-.navbar.scrolled .home{
+.navbar.scrolled .home , .navbar.scrolled1 .home{
     content: "";
 border-bottom: 2px solid black;
 }
+
 .navbar.scrolled .book {
     border-bottom: 2px solid white;
 }
 
+.navbar.scrolled1 .author {
+    border-bottom: 2px solid white;
+}
 .authors{
     display:grid;
     justify-content: center;

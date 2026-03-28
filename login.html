@@ -71,26 +71,6 @@
       <a href="login.html" class="btn btn-secondary w-100">Reset</a>
     </form>
   </div>
-
-  <script>
-    function validateLogin() {
-      //  Set your valid credentials here
-      const validUsername = "admin";
-      const validPassword = "admin@123";
-
-      //  Get values entered by user
-      const username = document.getElementById("username").value;
-      const password = document.getElementById("password").value;
-
-      if (username === validUsername && password === validPassword) {
-        // redirect if correct
-        window.location.href = "index.html"; 
-        return false; // prevent form default submission
-      } else {
-        alert("Invalid username or password. Try again!");
-        return false; // stay on same page
-      }
-    }
-  </script>
+<script src="script.js"></script>
 </body>
 </html>
