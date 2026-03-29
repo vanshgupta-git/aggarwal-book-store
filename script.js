@@ -65,3 +65,37 @@ buyButtons.forEach(button => {
         alert(`${bookName} added to cart! Total items: ${totalQuantity}`);
     });
 });
+
+// home scroll
+document.querySelector(".home").addEventListener("click", function(e) {
+    e.preventDefault();
+
+    const section = document.getElementsByTagName('nav');
+
+    window.scrollTo({
+        top: section.offsetTop - 100,
+        behavior: "smooth"
+    });
+});
+// book scroll
+document.querySelector(".book").addEventListener("click", function(e) {
+    e.preventDefault();
+
+    const section = document.getElementById("books-section");
+
+    window.scrollTo({
+        top: section.offsetTop - 100,
+        behavior: "smooth"
+    });
+});
+// author scroll
+document.querySelector(".author").addEventListener("click", function(e) {
+    e.preventDefault();
+
+    const section = document.getElementById("authors-section");
+
+    window.scrollTo({
+        top: section.offsetTop - 80,
+        behavior: "smooth"
+    });
+});
